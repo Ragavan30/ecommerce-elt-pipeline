@@ -45,3 +45,9 @@ cd dbt_project && dbt docs generate --profiles-dir . && dbt docs serve --profile
 
 ## Possible extensions
 Snowflake target, Streamlit dashboard on `mart_daily_revenue`, `dbt-expectations`, data contracts, failure alerts.
+
+## Screenshots
+![Lineage](docs/lineage.png)
+![Idempotent load](docs/idempotency.png)
+![SCD2 history](docs/scd2.png)
+![GitHub Actions](docs/actions.png)
