@@ -8,3 +8,4 @@ logs/
 __pycache__/
 .env
 dbt_project/.user.yml
+run.log
